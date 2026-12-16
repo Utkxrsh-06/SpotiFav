@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Spotify Intro Skipper",
+  "version": "1.0.3",
+  "description": "Automatically skip time ranges you choose in specific songs on the Spotify web player. Rules are saved permanently.",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://open.spotify.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Spotify Intro Skipper",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

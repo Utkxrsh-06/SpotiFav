@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Spotify Intro Skipper – Saved songs</title>
+<style>
+  body{max-width:720px;margin:32px auto;padding:0 16px;background:#121212;color:#fff;font:14px/1.5 system-ui,sans-serif}
+  h1{font-size:20px}
+  .bar{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+  input[type=text]{flex:1;min-width:180px;background:#2a2a2a;border:1px solid #444;color:#fff;border-radius:6px;padding:7px 9px}
+  button{background:#333;color:#fff;border:0;border-radius:6px;padding:7px 12px;cursor:pointer}
+  button:hover{background:#444}
+  .song{background:#1c1c1c;border:1px solid #2c2c2c;border-radius:10px;padding:10px 14px;margin-bottom:10px}
+  .song h3{margin:0 0 6px;font-size:14px;display:flex;justify-content:space-between;gap:10px}
+  .rule{display:flex;justify-content:space-between;align-items:center;padding:3px 0;color:#ccc}
+  .muted{color:#888}
+  a{color:#1ed760}
+  .msg{color:#f5a623;min-height:20px}
+</style></head>
+<body>
+  <h1>⏭ Spotify Intro Skipper — saved songs</h1>
+  <p class="muted">Everything here is stored permanently in your browser until you delete it. To add a range, play the song on open.spotify.com and use the panel above the player bar.</p>
+  <div class="bar">
+    <input type="text" id="search" placeholder="Search saved songs…">
+    <button id="export">Export</button>
+    <button id="import">Import</button>
+    <button id="wipe">Delete all</button>
+  </div>
+  <div class="msg" id="msg"></div>
+  <div id="list"></div>
+  <script src="options.js"></script>
+</body></html>
